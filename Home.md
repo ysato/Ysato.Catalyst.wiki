@@ -1,3 +1,18 @@
+# Catalyst
+
+## 動作環境
+
+* PHP（8.2〜8.4）
+* Laravel（11、12）
+
+### 推奨ツール（必須ではない）
+
+| Tool | Description |
+| --- | --- |
+| [Just](https://github.com/casey/just) | コマンドランナー |
+| [Docker](https://www.docker.com/ja-jp/) | 仮想環境 |
+| [PhpStorm](https://www.jetbrains.com/ja-jp/phpstorm/) | IDE |
+
 ## 何ができるの？
 
 ## 静的解析
