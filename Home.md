@@ -53,8 +53,10 @@
 ***
 
 
-* <a name="static-analysis">*1</a> https://ja.wikipedia.org/wiki/%E9%9D%99%E7%9A%84%E3%82%B3%E3%83%BC%E3%83%89%E8%A7%A3%E6%9E%90
-* <a name="linter">*2</a> https://ja.wikipedia.org/wiki/Lint
+* <a name="static-analysis">*1</a> [静的コード解析（wikipedia）](https://ja.wikipedia.org/wiki/%E9%9D%99%E7%9A%84%E3%82%B3%E3%83%BC%E3%83%89%E8%A7%A3%E6%9E%90)
+* <a name="linter">*2</a> [lint（wikipedia）](https://ja.wikipedia.org/wiki/Lint)
   * 構文エラーや潜在的なバグ、コーディングスタイルの違反などを検出する
-* <a name="dynamic-analysis">*3</a> https://ja.wikipedia.org/wiki/%E5%8B%95%E7%9A%84%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E8%A7%A3%E6%9E%90
-* <a name="coverage">*4</a> https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%BC%E3%83%89%E7%B6%B2%E7%BE%85%E7%8E%87
+* <a name="dynamic-analysis">*3</a> [動的プログラム解析（wikipedia）
+](https://ja.wikipedia.org/wiki/%E5%8B%95%E7%9A%84%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E8%A7%A3%E6%9E%90)
+* <a name="coverage">*4</a> [コード網羅率（wikipedia）
+](https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%BC%E3%83%89%E7%B6%B2%E7%BE%85%E7%8E%87)
