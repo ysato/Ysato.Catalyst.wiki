@@ -15,15 +15,15 @@
 
 ## 何ができるの？
 
-## 静的解析
+### 静的解析
 
-### 静的解析とは
+#### 静的解析とは
 
 > 実行ファイルを実行することなく解析を行うこと [*1](#static-analysis) 
 
 **→　PHPのコードに対して、プログラムを実行せずに解析を行い、問題点を洗い出すこと**
 
-### Catalystで取り扱う静的解析ツールの一覧
+#### Catalystで取り扱う静的解析ツールの一覧
 
 | Tool | Description |
 | --- | --- |
@@ -33,13 +33,13 @@
 | [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer) | PHPのリンター [*2](#linter) |
 | [Spectral](https://github.com/stoplightio/spectral) | OpenAPI Specのリンター [*2](#linter) |
 
-## 動的解析
+### 動的解析
 
-### 動的解析とは
+#### 動的解析とは
 
 > プログラムを実行して解析を行うこと [*3](#dynamic-analysis)
 
-### Catalystで取り扱う動的解析ツールの一覧
+#### Catalystで取り扱う動的解析ツールの一覧
 
 | Tool | Description |
 | --- | --- |
@@ -50,16 +50,16 @@
 | [Xdebug](https://github.com/xdebug/xdebug) | ステップごとのデバッグやプロファイリングなどの開発支援 |
 
 
-## 開発補助
+### 開発補助
 
-### Catalystで取り扱う動的解析ツールの一覧
+#### Catalystで取り扱う動的解析ツールの一覧
 
 | Tool | Description |
 | --- | --- |
 | [IDE Helper Generator for Laravel](https://github.com/barryvdh/laravel-ide-helper) | IDEが正確な補完機能を提供できるようにヘルパーファイルを生成する |
 | [act](https://github.com/nektos/act) | ローカルでGithub Actionsを実行する |
 
-## その他Catalystに含まれるもの
+### その他Catalystに含まれるもの
 
 * GitHub ActionsによるCIのテンプレート
 * GitHubルールセットのテンプレート
