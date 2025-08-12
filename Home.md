@@ -37,12 +37,14 @@
 
 ## 開発補助
 
+### Catalystで取り扱う動的解析ツールの一覧
+
 | Tool | Description |
 | --- | --- |
 | [IDE Helper Generator for Laravel](https://github.com/barryvdh/laravel-ide-helper) | IDEが正確な補完機能を提供できるようにヘルパーファイルを生成する |
 | [act](https://github.com/nektos/act) | ローカルでGithub Actionsを実行する |
 
-## その他
+## その他Catalystに含まれるもの
 
 * GitHub ActionsによるCIのテンプレート
 * GitHubルールセットのテンプレート
