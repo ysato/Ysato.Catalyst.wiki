@@ -45,8 +45,8 @@
 | --- | --- |
 | [PHPUnit](https://github.com/sebastianbergmann/phpunit) | テスティングフレームワーク（主に単体テスト用） |
 | [Laravel OpenAPI Validator](https://github.com/kirschbaum-development/laravel-openapi-validator) | OpenAPI Specに準拠しているか検証する |
-| [Spectator](https://github.com/ysato/Ysato.Spectator) | OpenAPI Specのカバレッジ [*4](#coverage) を測定・可視化する |
-| [PCOV](https://github.com/krakjoe/pcov) | コードカバレッジ [*4](#coverage) を測定・可視化する |
+| [Spectator](https://github.com/ysato/Ysato.Spectator) | OpenAPI Specのカバレッジ [*4](#coverage) を測定・可視化 |
+| [PCOV](https://github.com/krakjoe/pcov) | コードカバレッジ [*4](#coverage) を測定・可視化 |
 | [Xdebug](https://github.com/xdebug/xdebug) | ステップごとのデバッグやプロファイリングなどの開発支援 |
 
 
@@ -56,8 +56,8 @@
 
 | Tool | Description |
 | --- | --- |
-| [IDE Helper Generator for Laravel](https://github.com/barryvdh/laravel-ide-helper) | IDEが正確な補完機能を提供できるようにヘルパーファイルを生成する |
-| [act](https://github.com/nektos/act) | ローカルでGithub Actionsを実行する |
+| [IDE Helper Generator for Laravel](https://github.com/barryvdh/laravel-ide-helper) | IDEが正確な補完機能を提供できるようにヘルパーファイルを生成 |
+| [act](https://github.com/nektos/act) | ローカルでGithub Actionsを実行 |
 
 ### その他Catalystに含まれるもの
 
